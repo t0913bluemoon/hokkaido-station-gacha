@@ -5,10 +5,10 @@
   --shadow:0 10px 30px rgba(22,50,74,.14);
 }
 @media (prefers-color-scheme: dark){
-  :root{ --paper:#0d1a27; --paper2:#132636; --card:#183044; --ink:#ecf3f9; --ink2:#bcd0df;
-    --muted:#8fa8bc; --line:#2e4a63; --accent:#f07a2a; --accent-d:#c85d18;
-    --teal:#5fc4cf; --teal-soft:#12353d; --red:#e06a5a; --mission-bg:#2c2113;
-    --shadow:0 10px 30px rgba(0,0,0,.45); }
+  :root{ --paper:#33506b; --paper2:#3e5f7c; --card:#456a89; --ink:#f4f9fd; --ink2:#dbe9f4;
+    --muted:#d4e4f1; --line:#7d9cb5; --accent:#ffab63; --accent-d:#c85d18;
+    --teal:#a5ecf5; --teal-soft:#356b7d; --red:#ffb3a3; --mission-bg:#5d4830;
+    --shadow:0 10px 30px rgba(13,32,48,.35); }
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
@@ -98,3 +98,12 @@ section.listbox h2 .cnt{background:var(--teal);color:#fff;font-size:11px;border-
 footer{text-align:center;font-size:11.5px;color:var(--muted);margin-top:30px;line-height:1.7}
 .shuffling #stName{opacity:.5}
 @media (prefers-reduced-motion: reduce){.stamp.pop{animation:none} #drawBtn{transition:none}}
+@media (prefers-color-scheme: dark){
+  /* 明るいティールの面には濃い文字を置いて読みやすく */
+  .line-pill,section.listbox h2 .cnt{background:var(--teal);color:#06303a}
+  #decideBtn.added{background:var(--teal);color:#06303a}
+  /* オレンジボタンは白文字が読める濃さに（文字用の明るいオレンジとは分ける） */
+  #drawBtn{background:#e05e10;box-shadow:0 8px 0 var(--accent-d),0 16px 28px rgba(13,32,48,.4)}
+  #drawBtn:active{box-shadow:0 3px 0 var(--accent-d)}
+  .chip button{color:var(--ink)}
+}
