@@ -1,0 +1,99 @@
+:root{
+  --paper:#e7eef4; --paper2:#d7e3ec; --card:#ffffff; --ink:#16324a; --ink2:#3c5a72;
+  --muted:#5d7285; --line:#b4c7d6; --accent:#e05e10; --accent-d:#b84a0a;
+  --teal:#0b6e7a; --teal-soft:#dcf0f2; --red:#c0392b; --mission-bg:#fff3df;
+  --shadow:0 10px 30px rgba(22,50,74,.14);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#0d1a27; --paper2:#132636; --card:#183044; --ink:#ecf3f9; --ink2:#bcd0df;
+    --muted:#8fa8bc; --line:#2e4a63; --accent:#f07a2a; --accent-d:#c85d18;
+    --teal:#5fc4cf; --teal-soft:#12353d; --red:#e06a5a; --mission-bg:#2c2113;
+    --shadow:0 10px 30px rgba(0,0,0,.45); }
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:18px 16px 40px}
+header{text-align:center;padding:10px 0 4px}
+.eyebrow{font-size:11px;letter-spacing:.26em;color:var(--teal);font-weight:800}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:32px;margin:6px 0 6px;letter-spacing:.06em}
+.sub{font-size:13.5px;color:var(--ink2);line-height:1.65;margin:0}
+.sub b{color:var(--accent-d)}
+@media (prefers-color-scheme: dark){.sub b{color:var(--accent)}}
+.route-line{display:flex;align-items:center;gap:0;margin:16px auto 4px;max-width:340px}
+.route-line i{flex:1;height:2px;background:repeating-linear-gradient(90deg,var(--teal) 0 6px,transparent 6px 12px)}
+.route-line b{width:9px;height:9px;border-radius:50%;background:var(--paper);border:2.5px solid var(--ink);flex:none}
+.route-line b.pin{background:var(--accent);border-color:var(--accent);width:12px;height:12px}
+/* controls */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:14px;box-shadow:var(--shadow)}
+.panel h2{font-size:12px;letter-spacing:.14em;color:var(--muted);margin:0 0 10px;font-weight:800}
+label.flabel{font-size:12.5px;font-weight:800;color:var(--ink2);display:block;margin-bottom:6px}
+select{width:100%;padding:12px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font-size:15px;min-height:48px}
+.mission-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.mission-row p{margin:0;font-size:13.5px;line-height:1.5;font-weight:700}
+.mission-row small{display:block;color:var(--muted);font-size:11.5px;font-weight:400}
+.switch{flex:none;width:56px;height:32px;border-radius:999px;background:#a9bccb;border:0;position:relative;cursor:pointer}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:.2s;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.switch.on{background:var(--teal)}
+.switch.on::after{left:27px}
+.pool{font-size:12.5px;color:var(--ink2);text-align:center;margin:12px 0 2px;font-weight:700}
+.pool b{color:var(--accent-d);font-size:14px}
+@media (prefers-color-scheme: dark){.pool b{color:var(--accent)}}
+/* draw button */
+.draw-wrap{text-align:center;margin:20px 0 6px}
+#drawBtn{width:100%;max-width:420px;border:0;cursor:pointer;background:var(--accent);color:#fff;font-size:22px;font-weight:800;letter-spacing:.08em;padding:20px 16px;border-radius:18px;box-shadow:0 8px 0 var(--accent-d),0 16px 28px rgba(184,74,10,.32);transition:transform .08s, box-shadow .08s}
+#drawBtn:active{transform:translateY(5px);box-shadow:0 3px 0 var(--accent-d)}
+#drawBtn:disabled{opacity:.8}
+.draw-hint{font-size:12px;color:var(--muted);margin-top:12px}
+/* ticket */
+.ticket{margin-top:18px;background:var(--card);border:1.5px solid var(--ink);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.ticket-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 16px;border-bottom:2px solid var(--ink);background:var(--teal-soft);font-size:11px;letter-spacing:.16em;font-weight:800}
+.ticket-top span:last-child{letter-spacing:.05em;color:var(--ink2);white-space:nowrap}
+.ticket-body{padding:18px 16px 8px;display:flex;gap:14px}
+.ticket-main{flex:1;min-width:0}
+.fromto{font-size:11px;letter-spacing:.2em;color:var(--teal);font-weight:800}
+#stName{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:42px;line-height:1.15;margin:4px 0 0;font-weight:700;word-break:keep-all}
+#stReading{font-size:14px;color:var(--ink2);font-weight:700;margin:2px 0 10px}
+.badges{display:flex;flex-wrap:wrap;gap:7px}
+#stLine{display:inline-block;background:var(--teal);color:#fff;font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px}
+#soonBadge{display:none;background:transparent;color:var(--red);border:1.5px solid var(--red);font-weight:800;font-size:12px;padding:4px 11px;border-radius:999px}
+#soonBadge.show{display:inline-block}
+#stMeta{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.6}
+.mission-box{display:none;margin-top:12px;background:var(--mission-bg);border:1.5px dashed var(--accent);border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.6}
+.mission-box b{color:var(--accent-d);font-size:11px;letter-spacing:.14em;display:block;margin-bottom:2px}
+@media (prefers-color-scheme: dark){.mission-box b{color:var(--accent)}}
+.mission-box.show{display:block}
+/* stamp */
+.stamp{flex:none;width:118px;height:118px;border:3px solid var(--red);border-radius:8px;color:var(--red);display:flex;flex-direction:column;overflow:hidden;background:rgba(192,57,43,.04);transform:rotate(-4deg)}
+.stamp .icons{display:flex;justify-content:center;padding:8px 0 2px}
+.stamp .icons svg{width:26px;height:26px;stroke:var(--red)}
+.stamp .sname{font-family:"Hiragino Mincho ProN",serif;font-weight:700;font-size:16px;text-align:center;line-height:1.2;padding:0 4px;min-height:20px;white-space:nowrap}
+.stamp .band{margin-top:auto;border-top:2px solid var(--red);border-bottom:2px solid var(--red);text-align:center;font-weight:800;font-size:12.5px;letter-spacing:.08em;padding:3px 0;background:rgba(192,57,43,.08)}
+.stamp .foot{text-align:center;font-size:8.5px;letter-spacing:.16em;font-weight:800;padding:4px 0 5px;white-space:nowrap}
+.stamp.pop{animation:stampIn .45s cubic-bezier(.2,2.2,.4,1)}
+@keyframes stampIn{0%{transform:rotate(-4deg) scale(2.1);opacity:0}60%{opacity:1}100%{transform:rotate(-4deg) scale(1)}}
+.perf{height:14px;background-image:radial-gradient(circle at 8px 7px, var(--paper) 5px, transparent 5.5px);background-size:22px 14px;border-top:1.5px dashed var(--line);margin-top:10px}
+.ticket-foot{display:flex;gap:10px;padding:6px 16px 16px;flex-wrap:wrap}
+#decideBtn{flex:1;min-width:200px;background:var(--ink);color:#fff;border:0;border-radius:12px;padding:14px;font-size:15px;font-weight:800;cursor:pointer;min-height:50px}
+@media (prefers-color-scheme: dark){#decideBtn{background:var(--teal);color:#08222a}}
+#decideBtn.added{background:var(--teal);color:#fff}
+#againBtn{background:transparent;border:1.5px solid var(--line);color:var(--ink2);border-radius:12px;padding:14px 18px;font-size:14px;font-weight:700;cursor:pointer;min-height:50px}
+.empty{text-align:center;padding:26px 10px;color:var(--muted);font-size:13.5px;line-height:1.7}
+.hidden{display:none!important}
+/* lists */
+section.listbox{margin-top:22px}
+section.listbox h2{font-size:14px;margin:0 0 8px;display:flex;align-items:center;gap:8px}
+section.listbox h2 .cnt{background:var(--teal);color:#fff;font-size:11px;border-radius:999px;padding:2px 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 8px 8px 13px;font-size:13.5px;font-weight:700}
+.chip small{color:var(--teal);font-weight:700;font-size:11px}
+.chip button{border:0;background:var(--paper2);width:28px;height:28px;border-radius:50%;cursor:pointer;color:var(--ink2);font-size:14px;line-height:1}
+.hist{list-style:none;margin:0;padding:0}
+.hist li{display:flex;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 13px;margin-bottom:7px;font-size:13.5px}
+.hist li b{font-family:"Hiragino Mincho ProN",serif}
+.hist li b small{font-family:inherit;color:var(--muted);font-weight:400;font-size:11.5px;margin-left:6px}
+.hist li span{color:var(--teal);font-size:12px;font-weight:700;white-space:nowrap}
+.none-note{font-size:12.5px;color:var(--muted)}
+footer{text-align:center;font-size:11.5px;color:var(--muted);margin-top:30px;line-height:1.7}
+.shuffling #stName{opacity:.5}
+@media (prefers-reduced-motion: reduce){.stamp.pop{animation:none} #drawBtn{transition:none}}

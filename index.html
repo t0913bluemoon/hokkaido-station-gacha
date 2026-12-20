@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>行き先ガチャ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">HOKKAIDO STATION GACHA</div>
+    <h1>行き先ガチャ</h1>
+    <p class="sub">次はどこへ行く？ 北海道の現存駅<b id="totalNote">194駅</b>から<br>今日の行き先を1つ引くガチャです。迷ったら、運にまかせて出かけよう。</p>
+    <div class="route-line" aria-hidden="true"><b></b><i></i><b></b><i></i><b class="pin"></b><i></i><b></b></div>
+  </header>
+
+  <div class="panel" aria-label="ガチャの設定">
+    <h2>ガチャの設定</h2>
+    <label class="flabel" for="lineSel">路線でしぼる</label>
+    <select id="lineSel">
+      <option value="all">すべての路線</option>
+    </select>
+    <div class="mission-row">
+      <p>旅ミッションを出す<small>結果に、ささやかなお題が1つ付きます</small></p>
+      <button type="button" class="switch" id="missionSwitch" aria-label="旅ミッションモードのオン・オフ" aria-pressed="false"></button>
+    </div>
+    <p class="pool" id="poolNote"></p>
+  </div>
+
+  <div class="draw-wrap">
+    <button type="button" id="drawBtn">ガチャを引く</button>
+    <p class="draw-hint">何度でも引けます。ピンと来たら「これに決めた！」へ</p>
+  </div>
+
+  <div class="ticket hidden" id="ticket" aria-live="polite">
+    <div class="ticket-top"><span>行き先きっぷ ・ DESTINATION TICKET</span><span id="ticketNo">No.0000</span></div>
+    <div class="ticket-body">
+      <div class="ticket-main">
+        <div class="fromto">本日の行き先 ／ DESTINATION</div>
+        <div id="stName">—</div>
+        <div id="stReading">—</div>
+        <div class="badges">
+          <span id="stLine">—</span>
+          <span id="soonBadge">2027年3月廃止予定・行けるうちに</span>
+        </div>
+        <p id="stMeta"></p>
+        <div class="mission-box" id="missionBox"><b>今日の旅ミッション</b><span id="missionText"></span></div>
+      </div>
+      <div class="stamp" id="stamp" aria-label="駅スタンプ">
+        <div class="icons">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" aria-hidden="true"><rect x="5" y="3" width="14" height="13" rx="3"/><path d="M5 10h14M9 20l1.5-4M15 20l-1.5-4"/><circle cx="9" cy="13" r=".6" fill="currentColor"/><circle cx="15" cy="13" r=".6" fill="currentColor"/></svg>
+        </div>
+        <div class="sname" id="stampName">—</div>
+        <div class="band" id="stampDate">—</div>
+        <div class="foot">STATION GACHA</div>
+      </div>
+    </div>
+    <div class="perf" aria-hidden="true"></div>
+    <div class="ticket-foot">
+      <button type="button" id="decideBtn">✔ これに決めた！行きたいリストへ</button>
+      <button type="button" id="againBtn">もう一回引く</button>
+    </div>
+  </div>
+  <p class="empty" id="emptyNote">まだ引いていません。上のボタンで最初の一枚をどうぞ。</p>
+
+  <section class="listbox" aria-label="行きたいリスト">
+    <h2>行きたいリスト <span class="cnt" id="wantCnt">0件</span></h2>
+    <div class="chips" id="wantList"><span class="none-note">「これに決めた！」を押した駅がここにたまります。</span></div>
+  </section>
+
+  <section class="listbox" aria-label="ガチャ履歴">
+    <h2>引いた履歴</h2>
+    <ul class="hist" id="histList"><li style="justify-content:flex-start"><span style="color:var(--muted);font-weight:400">まだ履歴はありません</span></li></ul>
+  </section>
+
+  <footer>行き先ガチャ<br>対象は北海道の現存駅<span id="footTotal">194駅</span>です（2027年3月廃止予定の5駅を含みます）。<br>リストと履歴はこの画面を開いている間だけ保持されます。</footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
