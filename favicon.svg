@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect x="8" y="8" width="496" height="496" rx="96" fill="#33506b"/>
+<g transform="translate(0,-18) scale(0.92) translate(22,0)"><circle cx="256" cy="196" r="122" fill="#e7eef4"/>
+<circle cx="192" cy="164" r="40" fill="#e05e10"/><circle cx="298" cy="140" r="34" fill="#0b6e7a"/>
+<circle cx="288" cy="232" r="42" fill="#f2b705"/><circle cx="188" cy="248" r="28" fill="#c0392b"/>
+<rect x="146" y="312" width="220" height="128" rx="20" fill="#e05e10"/>
+<circle cx="256" cy="362" r="34" fill="#ffffff"/>
+<rect x="242" y="334" width="28" height="56" rx="12" fill="#16324a" transform="rotate(35 256 362)"/>
+<rect x="206" y="408" width="100" height="18" rx="9" fill="#16324a"/></g>
+<text x="256" y="470" text-anchor="middle" font-family="'Noto Sans CJK JP',sans-serif" font-size="44" font-weight="700" fill="#ffffff" letter-spacing="4">行き先ガチャ</text>
+</svg>
