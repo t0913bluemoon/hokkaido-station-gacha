@@ -13,7 +13,7 @@
   <header>
     <div class="eyebrow">HOKKAIDO STATION GACHA</div>
     <h1>行き先ガチャ</h1>
-    <p class="sub">次はどこへ行く？ 北海道の現存駅<b id="totalNote">194駅</b>から<br>今日の行き先を1つ引くガチャです。迷ったら、運にまかせて出かけよう。</p>
+    <p class="sub">次はどこへ行く？ JR北海道と道南いさりび鉄道の全<b id="totalNote">321駅</b>・<b id="lineNote">14路線</b>から<br>今日の行き先を1つ引くガチャです。迷ったら、運にまかせて出かけよう。</p>
     <div class="route-line" aria-hidden="true"><b></b><i></i><b></b><i></i><b class="pin"></b><i></i><b></b></div>
   </header>
 
@@ -42,9 +42,10 @@
         <div class="fromto">本日の行き先 ／ DESTINATION</div>
         <div id="stName">—</div>
         <div id="stReading">—</div>
-        <div class="badges">
-          <span id="stLine">—</span>
+        <div class="badges" id="stLines"></div>
+        <div class="badges" style="margin-top:7px">
           <span id="soonBadge">2027年3月廃止予定・行けるうちに</span>
+          <span id="tempBadge">季節限定で停車する駅です</span>
         </div>
         <p id="stMeta"></p>
         <div class="mission-box" id="missionBox"><b>今日の旅ミッション</b><span id="missionText"></span></div>
@@ -76,7 +77,7 @@
     <ul class="hist" id="histList"><li style="justify-content:flex-start"><span style="color:var(--muted);font-weight:400">まだ履歴はありません</span></li></ul>
   </section>
 
-  <footer>行き先ガチャ<br>対象は北海道の現存駅<span id="footTotal">194駅</span>です（2027年3月廃止予定の5駅を含みます）。<br>リストと履歴はこの画面を開いている間だけ保持されます。</footer>
+  <footer>行き先ガチャ<br>対象はJR北海道の道内旅客駅311駅と道南いさりび鉄道線の駅を合わせた<span id="footTotal">321駅</span>です（2026年4月時点・重複する駅は1つに数えています）。<br>2027年3月廃止予定の5駅と、季節限定で停車する駅を含みます。札幌市営地下鉄・市電、貨物駅、信号場は含みません。<br>リストと履歴はこの画面を開いている間だけ保持されます。</footer>
 </div>
 
 <script src="app.js"></script>

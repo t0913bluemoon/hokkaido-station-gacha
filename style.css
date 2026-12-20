@@ -55,9 +55,10 @@ select{width:100%;padding:12px;border-radius:10px;border:1.5px solid var(--line)
 #stName{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:42px;line-height:1.15;margin:4px 0 0;font-weight:700;word-break:keep-all}
 #stReading{font-size:14px;color:var(--ink2);font-weight:700;margin:2px 0 10px}
 .badges{display:flex;flex-wrap:wrap;gap:7px}
-#stLine{display:inline-block;background:var(--teal);color:#fff;font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px}
-#soonBadge{display:none;background:transparent;color:var(--red);border:1.5px solid var(--red);font-weight:800;font-size:12px;padding:4px 11px;border-radius:999px}
-#soonBadge.show{display:inline-block}
+.line-pill{display:inline-block;background:var(--teal);color:#fff;font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px}
+#soonBadge,#tempBadge{display:none;background:transparent;color:var(--red);border:1.5px solid var(--red);font-weight:800;font-size:12px;padding:4px 11px;border-radius:999px}
+#tempBadge{color:var(--teal);border-color:var(--teal)}
+#soonBadge.show,#tempBadge.show{display:inline-block}
 #stMeta{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.6}
 .mission-box{display:none;margin-top:12px;background:var(--mission-bg);border:1.5px dashed var(--accent);border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.6}
 .mission-box b{color:var(--accent-d);font-size:11px;letter-spacing:.14em;display:block;margin-bottom:2px}
@@ -92,7 +93,7 @@ section.listbox h2 .cnt{background:var(--teal);color:#fff;font-size:11px;border-
 .hist li{display:flex;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 13px;margin-bottom:7px;font-size:13.5px}
 .hist li b{font-family:"Hiragino Mincho ProN",serif}
 .hist li b small{font-family:inherit;color:var(--muted);font-weight:400;font-size:11.5px;margin-left:6px}
-.hist li span{color:var(--teal);font-size:12px;font-weight:700;white-space:nowrap}
+.hist li span{color:var(--teal);font-size:12px;font-weight:700;text-align:right}
 .none-note{font-size:12.5px;color:var(--muted)}
 footer{text-align:center;font-size:11.5px;color:var(--muted);margin-top:30px;line-height:1.7}
 .shuffling #stName{opacity:.5}
